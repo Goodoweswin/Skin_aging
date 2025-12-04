@@ -1,0 +1,30 @@
+# 生信大数据
+*.fastq*
+*.fq*
+*.bam
+*.bami
+*.cram
+*.crai
+*.h5ad
+*.loom
+*.rds
+*.bw
+*.bigWig
+results/
+temp/
+logs/
+
+# 编辑器 & 系统
+.vscode/
+.idea/
+*.swo
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python/R 缓存
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.renv/
